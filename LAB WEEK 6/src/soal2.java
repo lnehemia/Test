@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class soal2 {
+    public static void main(String[] args) {
+        Scanner s = new Scanner(System.in);
+        System.out.println("Masukkan ukuran tabel");
+        int tabel = s.nextInt();
+
+        for (int i = 1; i <= tabel; i++) {
+            for (int j = 1; j <= tabel; j++) {
+                if (i % 2 == 0) {
+                    System.out.print("O");
+                } else {
+                    System.out.print("X");
+                }
+            }
+            System.out.println("");
+        }
+        s.close();
+    }
+
+}
